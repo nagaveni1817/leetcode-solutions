@@ -6,6 +6,7 @@ class Solution {
             if(nums[fast]!=nums[slow]){
                 slow++;
                 nums[slow]=nums[fast];
+               
             }
         
         }
